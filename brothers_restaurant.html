@@ -1,0 +1,206 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Brothers Restaurant - Commande en ligne</title>
+  <style>
+    body {
+      background-color: #0d1b2a;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #1b263b;
+      padding: 20px;
+      text-align: center;
+      color: #1e90ff;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+    .menu-section {
+      background-color: #1b263b;
+      padding: 15px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    .menu-section h2 {
+      color: #1e90ff;
+      border-bottom: 1px solid #1e90ff;
+      padding-bottom: 5px;
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 5px 0;
+    }
+    .order-form {
+      background-color: #1b263b;
+      padding: 20px;
+      border-radius: 12px;
+    }
+    input, textarea, select, button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: none;
+      border-radius: 6px;
+      background-color: #0d1b2a;
+      color: white;
+    }
+    button {
+      background-color: #1e90ff;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #007bff;
+    }
+    img.menu-img {
+      width: 100%;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BROTHERS RESTAURANT</h1>
+    <p>Commande en ligne - Choisissez vos plats préférés</p>
+  </header>
+  <div class="container">
+    <div>
+      <div class="menu-section">
+        <h2>Panuzzo</h2>
+        <img src="panuzzo.jpg" class="menu-img" alt="Panuzzo">
+        <div class="menu-item"><span>Thon + Escalope</span><span>8000 / 12000</span></div>
+        <div class="menu-item"><span>Escalope + Fromage</span><span>8500 / 13000</span></div>
+        <div class="menu-item"><span>Panée + Fromage</span><span>9500 / 15000</span></div>
+        <div class="menu-item"><span>Kebab + Fromage</span><span>10500 / 15500</span></div>
+        <div class="menu-item"><span>Chicken Champignons</span><span>12500 / 21000</span></div>
+      </div>
+
+      <div class="menu-section">
+        <h2>Baguette Farcie</h2>
+        <div class="menu-item"><span>Jambon</span><span>8000</span></div>
+        <div class="menu-item"><span>Thon</span><span>8500</span></div>
+        <div class="menu-item"><span>Escalope</span><span>8500</span></div>
+        <div class="menu-item"><span>Panée</span><span>9000</span></div>
+        <div class="menu-item"><span>Kebab</span><span>9500</span></div>
+        <div class="menu-item"><span>Brothers</span><span>10500</span></div>
+      </div>
+
+      <div class="menu-section">
+        <h2>Makloub</h2>
+        <div class="menu-item"><span>Jambon</span><span>7000</span></div>
+        <div class="menu-item"><span>Thon</span><span>7500</span></div>
+        <div class="menu-item"><span>Escalope</span><span>8000</span></div>
+        <div class="menu-item"><span>Panée</span><span>8500</span></div>
+        <div class="menu-item"><span>Kebab</span><span>8500</span></div>
+        <div class="menu-item"><span>Brothers</span><span>9500</span></div>
+      </div>
+
+      <div class="menu-section">
+        <h2>Pizza</h2>
+        <img src="pizza.jpg" class="menu-img" alt="Pizza">
+        <div class="menu-item"><span>Margheritta</span><span>7000 / 8500 / 9500</span></div>
+        <div class="menu-item"><span>Cardinale</span><span>7500 / 9500 / 10500</span></div>
+        <div class="menu-item"><span>Fhunghi</span><span>8000 / 9500 / 11000</span></div>
+        <div class="menu-item"><span>Toscana</span><span>8500 / 10000 / 12000</span></div>
+        <div class="menu-item"><span>Tonno</span><span>8500 / 10500 / 12500</span></div>
+        <div class="menu-item"><span>Peperoni</span><span>9500 / 11000 / 13000</span></div>
+        <div class="menu-item"><span>Mare Monte</span><span>10500 / 11500 / 13500</span></div>
+        <div class="menu-item"><span>Chicken</span><span>9500 / 11500 / 14000</span></div>
+        <div class="menu-item"><span>Quattro Stagioni</span><span>10000 / 12000 / 14500</span></div>
+        <div class="menu-item"><span>Mexicaine</span><span>11000 / 13500 / 15500</span></div>
+        <div class="menu-item"><span>Quattro Fromage</span><span>11500 / 13500 / 16000</span></div>
+        <div class="menu-item"><span>Berber</span><span>12000 / 14000 / 18000</span></div>
+        <div class="menu-item"><span>Coletta</span><span>13500 / - / 18000</span></div>
+        <div class="menu-item"><span>Cinq Fromage</span><span>- / - / 20000</span></div>
+        <div class="menu-item"><span>Frutti Di Mare</span><span>- / - / 23000</span></div>
+        <div class="menu-item"><span>Brothers</span><span>- / - / 28000</span></div>
+      </div>
+
+      <div class="menu-section">
+        <h2>Pasta</h2>
+        <div class="menu-item"><span>Puttanesca</span><span>13000</span></div>
+        <div class="menu-item"><span>Red Chicken</span><span>14000</span></div>
+        <div class="menu-item"><span>Bolognaise</span><span>16000</span></div>
+        <div class="menu-item"><span>White Chicken</span><span>17000</span></div>
+        <div class="menu-item"><span>Head Shot</span><span>18000</span></div>
+        <div class="menu-item"><span>Lasagna Bolognaise</span><span>18000</span></div>
+        <div class="menu-item"><span>Risotto Polloe Funghi</span><span>18000</span></div>
+        <div class="menu-item"><span>Risotto Gamberetti</span><span>20000</span></div>
+        <div class="menu-item"><span>Frutti Di Mare</span><span>21000</span></div>
+      </div>
+
+      <div class="menu-section">
+        <h2>Plat</h2>
+        <div class="menu-item"><span>Escalope Grillé</span><span>13000</span></div>
+        <div class="menu-item"><span>Healthy</span><span>14000</span></div>
+        <div class="menu-item"><span>Escalope Panée</span><span>15000</span></div>
+        <div class="menu-item"><span>Cordon Bleu</span><span>16000</span></div>
+        <div class="menu-item"><span>Poisson Grillé</span><span>16500</span></div>
+        <div class="menu-item"><span>Kebab</span><span>16500</span></div>
+        <div class="menu-item"><span>Healthy Food</span><span>18000</span></div>
+        <div class="menu-item"><span>Grillade Mixte</span><span>22000</span></div>
+        <div class="menu-item"><span>Fruit De Mer</span><span>29500</span></div>
+      </div>
+
+      <div class="menu-section">
+        <h2>Ojja</h2>
+        <div class="menu-item"><span>Escalope</span><span>12500</span></div>
+        <div class="menu-item"><span>Merguez</span><span>14500</span></div>
+        <div class="menu-item"><span>Fruit De Mer</span><span>21000</span></div>
+      </div>
+
+      <div class="menu-section">
+        <h2>Supplement</h2>
+        <div class="menu-item"><span>Oeuf</span><span>700</span></div>
+        <div class="menu-item"><span>Jambon/Peperoni</span><span>2000</span></div>
+        <div class="menu-item"><span>Champignons</span><span>2500</span></div>
+        <div class="menu-item"><span>Viande Hachée (100gr)</span><span>3500</span></div>
+        <div class="menu-item"><span>Escalope</span><span>3000</span></div>
+        <div class="menu-item"><span>Thon (100gr)</span><span>3000</span></div>
+        <div class="menu-item"><span>Merguez</span><span>2500</span></div>
+        <div class="menu-item"><span>Fromage (100gr)</span><span>3500</span></div>
+        <div class="menu-item"><span>Plat Frites (Big)</span><span>3500</span></div>
+        <div class="menu-item"><span>Plat Frites (Small)</span><span>2500</span></div>
+      </div>
+
+      <div class="menu-section">
+        <h2>Boisson</h2>
+        <div class="menu-item"><span>Eau Minérale 0.5L</span><span>1000</span></div>
+        <div class="menu-item"><span>Eau Minérale 1L</span><span>1500</span></div>
+        <div class="menu-item"><span>Eau Minérale 1.5L</span><span>2000</span></div>
+        <div class="menu-item"><span>Soda</span><span>2500</span></div>
+        <div class="menu-item"><span>Café Expresso</span><span>2500</span></div>
+        <div class="menu-item"><span>Café Cappuccino</span><span>3500</span></div>
+        <div class="menu-item"><span>Jus De Fruits</span><span>4000</span></div>
+      </div>
+    </div>
+
+    <div class="order-form">
+      <h2>Passer votre commande</h2>
+      <form>
+        <label>Nom et prénom</label>
+        <input type="text" placeholder="Votre nom complet">
+        <label>Numéro de téléphone</label>
+        <input type="tel" placeholder="Ex: +216 22 108 725">
+        <label>Adresse</label>
+        <input type="text" placeholder="Rue, ville...">
+        <label>Votre commande</label>
+        <textarea placeholder="Écrivez ici les plats que vous voulez..."></textarea>
+        <button type="submit">Envoyer la commande</button>
+      &nbsp;&nbsp;&nbsp;
+      </form>
+    </div>
+  </div>
+</body>
+</html>
